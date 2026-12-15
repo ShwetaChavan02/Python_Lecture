@@ -1,5 +1,6 @@
 # python unit 4
 # Introduction to Python Libraries
+# jupyter notebook is used to run python code in browser
 
 # claculate average
 df["Average"]=df[["Python","DSA","ADBMS"]].mean(axis=1)
