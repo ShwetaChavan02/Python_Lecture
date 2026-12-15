@@ -3,7 +3,10 @@
 # jupyter notebook is used to run python code in browser
 
 # claculate average
-df["Average"]=df[["Python","DSA","ADBMS"]].mean(axis=1)
+import pandas as pd  # pyright: ignore[reportMissingModuleSource]
+
+df = pd.DataFrame(columns=["Python", "DSA", "ADBMS"])
+df["Average"] = df[["Python", "DSA", "ADBMS"]].mean(axis=1)
 
 # delete a column
 df.drop(columns={"Average"},inplace=True)

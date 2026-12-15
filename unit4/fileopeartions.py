@@ -3,7 +3,7 @@
 # jupyter notebook is used to run python code in browser# file operations
 
 # handeling missing values adn duplicate data
-import pandas as pd  # pyright: ignore[reportMissingModuleSource]
+import pandas as pd  # type: ignore
 data={
     "Name":["Rohan","Harshita","Tanay","Chitra","Chitra"],
     "Marks":[78,65,None,85,85],
